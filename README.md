@@ -1,0 +1,1 @@
+# football-analytics-wc2026-simulator-
